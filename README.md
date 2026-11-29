@@ -8,7 +8,7 @@ Website: https://tiantongwang001.github.io/
 
 - `index.html`: biography, research directions, selected publications, education, teaching, and contact details.
 - `style.css`: academic profile sidebar, reading layout, responsive typography, keyboard focus states, and print styles.
-- `publications.bib`: BibTeX entries for the five selected publications, also available through each paper's expandable citation.
+- `publications.bib`: BibTeX entries for the six selected publications, also available through each paper's expandable citation.
 - `profile.jpg`: original profile photograph.
 - `CV_WangTiantong.pdf`: current public CV, with personal telephone numbers removed and the academic email retained. Keep this filename when updating so existing links continue to work.
 - `favicon.svg`: site icon.
