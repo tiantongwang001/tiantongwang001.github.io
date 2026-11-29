@@ -12,6 +12,7 @@ Website: https://tiantongwang001.github.io/
 - `profile.jpg`: original profile photograph.
 - `CV_WangTiantong.pdf`: current public CV, with personal telephone numbers removed and the academic email retained. Keep this filename when updating so existing links continue to work.
 - `favicon.svg`: site icon.
+- `cv/`: LaTeX source for the CV (`CV_WangTiantong.tex` with `resume.cls`).
 
 ## Hosting
 
@@ -23,7 +24,7 @@ Edit the relevant section in `index.html` and the styling in `style.css`. All co
 
 For each publication, preserve the full title, author order, venue, year, and official paper link. Emphasize Tiantong Wang's name with `<strong>`. Add contribution or presentation designations only when verified. Put new papers in the appropriate year group, and keep each expandable BibTeX entry consistent with `publications.bib`.
 
-Replace `CV_WangTiantong.pdf` with the latest CV and update the footer's last-updated month. When changing `style.css`, update the stylesheet version query in `index.html` so returning visitors receive the new styles.
+To update the CV, edit `cv/CV_WangTiantong.tex`, run `pdflatex CV_WangTiantong.tex` twice inside `cv/`, and copy the resulting PDF over `CV_WangTiantong.pdf` at the repository root. Keep telephone numbers out of the public CV. Then update the footer's last-updated month. When changing `style.css`, update the stylesheet version query in `index.html` so returning visitors receive the new styles.
 
 The October 2026 content update follows the supplied CV. Research directions are concise summaries of its publication topics. The academic layout uses a profile sidebar and a separate reading column, with papers grouped by year. All publication content and citation panels remain usable without JavaScript. The original profile photograph, Chinese name, and PhD-candidate designation are retained from the existing site.
 

@@ -1,0 +1,45 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesClass{resume}[2026/10/12 Compact academic curriculum vitae]
+\DeclareOption*{\PassOptionsToClass{\CurrentOption}{article}}
+\ProcessOptions\relax
+\LoadClass[11pt,a4paper]{article}
+\RequirePackage[T1]{fontenc}
+\RequirePackage{times}
+\RequirePackage[left=0.57in,right=0.57in,top=0.40in,bottom=0.44in]{geometry}
+\RequirePackage{enumitem}
+\RequirePackage{microtype}
+\RequirePackage[hidelinks]{hyperref}
+\RequirePackage{fancyhdr}
+\RequirePackage{lastpage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist[itemize]{leftmargin=1.15em,label=\textbullet,itemsep=1.5pt,topsep=3pt,parsep=0pt,partopsep=0pt}
+\setlist[enumerate]{leftmargin=1.5em,label={[\arabic*]},itemsep=7pt,topsep=3pt,parsep=0pt,partopsep=0pt}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\fontsize{9}{10}\selectfont\thepage\,/\,\pageref*{LastPage}}
+\setlength{\footskip}{15pt}
+\newcommand{\name}[1]{\def\cvname{#1}}
+\newcommand{\cvheader}[2]{%
+  \begin{center}
+    {\fontsize{22}{25}\selectfont\bfseries\cvname}\par
+    \vspace{3pt}
+    #1\par
+    \vspace{1pt}
+    #2
+  \end{center}
+  \vspace{-4pt}
+}
+\newenvironment{rSection}[1]{%
+  \par\addvspace{10pt}
+  {\large\bfseries\MakeUppercase{#1}}\par\nobreak
+  \vspace{2pt}\hrule height 0.5pt\nobreak\vspace{5pt}
+}{\par}
+\newcommand{\cventry}[3]{%
+  \textbf{#1}\hfill #2\par\nobreak
+  #3\par
+}
+\newcommand{\entrygap}{\par\vspace{7pt}}
+\endinput
